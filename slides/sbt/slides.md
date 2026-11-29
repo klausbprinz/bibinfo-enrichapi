@@ -2,7 +2,7 @@
 marp: true
 theme: default
 paginate: true
-footer: "Klaus Prinz | ÖNB"
+footer: "Eine API und (k)ein Zweck | Klaus Prinz | ÖNB"
 style: |
   section {
     font-size: 24px;
@@ -145,7 +145,7 @@ style: |
 
 <br>
 
-* **Bitte gebt meiner API einen Zweck.**
+* **Bitte helft mir, der cicfofo/cofpfo API einen Zweck zu geben.**
 * **Habt ihr Ideen für Anwendungen?**
 * **Fragen auch gern.**
 
